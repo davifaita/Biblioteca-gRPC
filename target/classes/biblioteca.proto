@@ -1,0 +1,34 @@
+syntax = "proto3";
+
+package biblioteca;
+
+// Opções para a geração de código Java
+option java_multiple_files = true;
+option java_package = "br.com.biblioteca.grpc";
+
+service Biblioteca {
+  rpc ListarLivrosDisponiveis (ConsultaLivrosRequest) returns (ListaLivrosResponse);
+  rpc ReservarLivro (OperacaoLivroRequest) returns (StatusResponse);
+  rpc DevolverLivro (OperacaoLivroRequest) returns (StatusResponse);
+  rpc ListarLivrosUsuario (ConsultaUsuarioRequest) returns (ListaLivrosResponse);
+}
+
+message ConsultaLivrosRequest {}
+
+message OperacaoLivroRequest {
+  string titulo = 1;
+  string usuario = 2;
+}
+
+message ConsultaUsuarioRequest {
+  string usuario = 1;
+}
+
+message ListaLivrosResponse {
+  repeated string titulos = 1;
+}
+
+message StatusResponse {
+  bool sucesso = 1;
+  string mensagem_erro = 2;
+}

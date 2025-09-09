@@ -1,0 +1,13 @@
+br\com\biblioteca\grpc\BibliotecaGrpc$BibliotecaMethodDescriptorSupplier.class
+br\com\biblioteca\grpc\BibliotecaGrpc$BibliotecaFutureStub.class
+br\com\biblioteca\grpc\BibliotecaGrpc$BibliotecaFileDescriptorSupplier.class
+br\com\biblioteca\grpc\BibliotecaGrpc$BibliotecaBaseDescriptorSupplier.class
+br\com\biblioteca\grpc\BibliotecaGrpc$BibliotecaImplBase.class
+br\com\biblioteca\grpc\BibliotecaGrpc$1.class
+br\com\biblioteca\grpc\BibliotecaGrpc$BibliotecaBlockingStub.class
+br\com\biblioteca\grpc\BibliotecaGrpc.class
+br\com\biblioteca\grpc\BibliotecaGrpc$AsyncService.class
+br\com\biblioteca\grpc\BibliotecaGrpc$BibliotecaStub.class
+br\com\biblioteca\grpc\BibliotecaGrpc$MethodHandlers.class
+br\com\biblioteca\grpc\BibliotecaGrpc$3.class
+br\com\biblioteca\grpc\BibliotecaGrpc$2.class
